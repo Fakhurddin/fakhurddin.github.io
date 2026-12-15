@@ -9,8 +9,8 @@
 - GitHub: https://github.com/fakhurddin
 - LinkedIn: https://www.linkedin.com/in/fakhurddin-junejo/
 - Email: fakhurjunejo12@gmail.com
-- CV (PDF): https://fakhurddin.github.io/Portfolio_Website/Files/Fakhurddin-CV.pdf
-- CV (Word): https://fakhurddin.github.io/Portfolio_Website/Files/Fakhurddin-CV.docx
+- CV (PDF): https://fakhurddin.github.io/Portfolio_Website/Files/Fakhurddin%20Resume.pdf
+- CV (Word): https://fakhurddin.github.io/Portfolio_Website/Files/Fakhurddin%20Resume.docx
 
 ## Products
 
